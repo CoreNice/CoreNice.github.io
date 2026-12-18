@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" class="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#08111f" />
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('portfolio-theme')
+      const theme = savedTheme === 'light' ? 'light' : 'dark'
+      document.documentElement.classList.toggle('dark', theme === 'dark')
+      document.documentElement.style.colorScheme = theme
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#08111f' : '#f7f9fc')
+    } catch {
+      document.documentElement.classList.add('dark')
+    }
+  </script>
+  <meta name="description" content="Personal portfolio of a informatics engineering student and software developer." />
+  <meta property="og:title" content="Justin's Portfolio" />
+  <meta property="og:description" content="Selected work, experience, education, skills, and certificates." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/images/foto-profesional.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <title>Justin's Portfolio</title>
+</head>
+
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e7f0ed"/><stop offset="1" stop-color="#d4e4df"/></linearGradient><linearGradient id="card" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f7faf9"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#bg)"/><circle cx="1030" cy="110" r="170" fill="#c2d8d1" opacity=".55"/><circle cx="150" cy="610" r="190" fill="#c5dcd5" opacity=".45"/>
+  <rect x="130" y="82" width="940" height="510" rx="22" fill="#172b34" opacity=".1"/><rect x="112" y="64" width="940" height="510" rx="22" fill="#fff"/>
+  <rect x="112" y="64" width="190" height="510" rx="22" fill="#192a33"/><rect x="280" y="64" width="22" height="510" fill="#192a33"/>
+  <circle cx="156" cy="117" r="17" fill="#79aaa0"/><text x="184" y="123" fill="#edf3f1" font-family="Arial,sans-serif" font-size="19" font-weight="700">stockroom</text>
+  <rect x="142" y="178" width="128" height="38" rx="8" fill="#2a414a"/><rect x="155" y="191" width="13" height="13" rx="3" fill="#91bcb2"/><rect x="178" y="192" width="74" height="8" rx="4" fill="#d2dfdb"/>
+  <g fill="#8fa3a5"><rect x="157" y="249" width="92" height="8" rx="4"/><rect x="157" y="292" width="78" height="8" rx="4"/><rect x="157" y="335" width="88" height="8" rx="4"/></g>
+  <text x="345" y="124" fill="#172b34" font-family="Arial,sans-serif" font-size="29" font-weight="700">Store overview</text><text x="345" y="153" fill="#83949a" font-family="Arial,sans-serif" font-size="14">Inventory and daily sales at a glance</text>
+  <g><rect x="344" y="183" width="195" height="104" rx="12" fill="url(#card)" stroke="#e5eeeb"/><rect x="560" y="183" width="195" height="104" rx="12" fill="url(#card)" stroke="#e5eeeb"/><rect x="776" y="183" width="225" height="104" rx="12" fill="url(#card)" stroke="#e5eeeb"/></g>
+  <g font-family="Arial,sans-serif"><text x="365" y="214" fill="#84949a" font-size="13">Total products</text><text x="365" y="258" fill="#172b34" font-size="32" font-weight="700">1,248</text><text x="581" y="214" fill="#84949a" font-size="13">Sales today</text><text x="581" y="258" fill="#172b34" font-size="32" font-weight="700">Rp 8.4M</text><text x="797" y="214" fill="#84949a" font-size="13">Low stock items</text><text x="797" y="258" fill="#397b78" font-size="32" font-weight="700">12</text></g>
+  <rect x="344" y="309" width="657" height="222" rx="12" fill="#fbfdfc" stroke="#e5eeeb"/><text x="366" y="344" fill="#263a42" font-family="Arial,sans-serif" font-size="17" font-weight="700">Sales performance</text>
+  <path d="M370 480c50-20 66-44 106-35s61-57 106-42 58-31 99-24 69-59 109-47 70-16 91-35" fill="none" stroke="#4d8c82" stroke-width="7" stroke-linecap="round"/><path d="M370 480c50-20 66-44 106-35s61-57 106-42 58-31 99-24 69-59 109-47 70-16 91-35v155H370z" fill="#dcebe6" opacity=".75"/>
+  <g stroke="#e7eeec" stroke-width="2"><path d="M370 387h590M370 431h590M370 475h590"/></g>
+  <text x="600" y="625" text-anchor="middle" fill="#496c68" font-family="Arial,sans-serif" font-size="19" letter-spacing="4">STORE MANAGEMENT SYSTEM</text>
+</svg>
